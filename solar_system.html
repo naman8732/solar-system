@@ -1,0 +1,131 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>    solar system </title>
+    <style>
+        *{
+            padding: 0%;
+            margin: 0%;
+
+        }
+        body {
+      background: black;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+        .sun{
+    position: absolute;
+    height: 40px;
+    width: 40px;
+    
+      background-image: radial-gradient(orange, red);
+      border-radius: 50%;
+      top: 50%;
+      left: 50%;
+       box-shadow: 0 0 40px 15px orange;
+       transform: translate(-50%, -50%);
+       /* z-index: 10; */
+
+}
+
+.orbit {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      border: 1px dashed rgba(255,255,255,0.3);
+      border-radius: 50%;
+      transform: translate(-50%, -50%);
+    }
+    .orbit1 {
+      height: 120px;  
+      width: 120px;
+      animation: rottate 5s  linear infinite;
+    }
+        .orbit1 .planet1 {
+      height: 15px;
+      width: 15px;
+      background: blue;
+      border-radius: 50%;
+      position: absolute;
+      top: 0;       
+      left: 50%;    
+      transform: translate(-50%, -50%);
+    }
+     .orbit2 {
+      height: 200px;
+      width: 200px;
+      animation: rottate 10s  linear infinite;
+    }
+    
+        .orbit2 .planet2 {
+      height: 15px;
+      width: 15px;
+      background:green;
+      border-radius: 50%;
+      position: absolute;
+      top: 0;       
+      left: 50%;    
+      transform: translate(-50%, -50%);
+    }
+    .orbit3{
+       height: 300px;
+      width: 300px;
+      animation: rottate 15s  linear infinite;
+    }
+
+    .orbit3 .planet3{
+        height: 15px;
+      width: 15px;
+      background:yellow;
+      border-radius: 50%;
+      position: absolute;
+      top: 0;       
+      left: 50%;    
+      transform: translate(-50%, -50%);
+
+    }
+    
+    @keyframes rottate {
+      from { transform: translate(-50%, -50%) rotate(0deg); }
+      to { transform: translate(-50%, -50%) rotate(360deg); }
+    }
+    .orbit4{
+        height: 400px;
+        width: 400px;
+        animation: rottate 25s linear infinite;
+    }
+    .orbit4 .planet4{
+         height: 15px;
+      width: 15px;
+      background: palegreen;
+      border-radius: 50%;
+      position: absolute;
+      top: 0;       
+      left: 50%;    
+      transform: translate(-50%, -50%);
+    }
+
+    </style>
+</head>
+<body>
+    <div class="system"> 
+        <div class="sun"></div>
+        <div class="orbit orbit1"> 
+            <div class="planet1"></div>
+        </div>
+        <div class="orbit orbit2"> 
+            <div class="planet2"></div>
+            </div>
+        <div class="orbit orbit3"> 
+            <div class="planet3"></div>
+        </div>
+        <div class="orbit orbit4">
+            <div class="planet4"></div>
+        </div>
+    </div>
+</body>
+</html>
